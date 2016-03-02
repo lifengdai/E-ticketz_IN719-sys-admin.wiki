@@ -1,6 +1,7 @@
 #####Team size
 
-`one person` :unamused: :unamused: :unamused:
+`two people` :smile: :smile: :smile: 
 
 #####Team member
 `Lifeng Dai` :boy:
+`Madhvi` :girl:
