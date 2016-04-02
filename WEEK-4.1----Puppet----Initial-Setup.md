@@ -13,6 +13,7 @@
 
 ### Management Server: Setup Puppet master and declare Mgmt machine as a Master
 
+
 1. Sudo apt-get update 
 
 2. Sudo apt-get install puppetmaster 
@@ -35,7 +36,8 @@ on the Db Machine
 /var/lib/puppet/ssl/certs (//showed a list of the present certificates)
 -Deleted all the unwanted certificates before proceeding any further. 
 -rm -Rf ssl ( ssl - is the name of the folder that contained all the unwanted certificates that was deleted).
--sudo killall puppet (//to kill any 
+-sudo killall puppet (//to kill any puppet services that are running).
+
 
 
 
