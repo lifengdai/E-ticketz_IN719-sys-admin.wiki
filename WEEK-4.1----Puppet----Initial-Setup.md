@@ -11,7 +11,7 @@
 3. As the app machine is operated by Ubuntu - the hostnames and hostfiles entry for this machine varies slightly compared to the rest of the debian machines. 
 
 
-### Management Server:
+### Management Server: Setup Puppet master and declare Mgmt machine as a Master
 
 1. Sudo apt-get update 
 
@@ -23,5 +23,19 @@
 
 5. /manifests/ site.pp (//created a text file that was initially left empty).
 
-6. Restarted puppet master 
+6. Restarted puppet master (sudo /etc/init.d/puppetmaster restart
+
+### Installing and connecting the Agent
+
+on the Db Machine
+1. sudo apt-get install puppet (//inorder to install puppet).
+
+2) We had to make sure all the present cerficates a cleared out before creating any new certificates.
+
+/var/lib/puppet/ssl/certs (//showed a list of the present certificates)
+-Deleted all the unwanted certificates before proceeding any further. 
+-rm -Rf ssl ( ssl - is the name of the folder that contained all the unwanted certificates that was deleted).
+-sudo killall puppet (//to kill any 
+
+
 
