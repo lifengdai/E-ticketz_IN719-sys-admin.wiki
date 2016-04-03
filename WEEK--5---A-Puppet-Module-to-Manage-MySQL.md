@@ -1,7 +1,7 @@
 ### MySQL Module Setup 
 
 
-**On the Training Machine" 
+**On the Training Machine**
 
 1) This is a spare machine that we is used for our own use. 
 
