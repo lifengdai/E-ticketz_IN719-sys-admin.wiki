@@ -15,6 +15,14 @@ A puppet module is a collection of related resources that can be applied to a no
 5)Copied the sudoers file from ____ to ______
 cd /etc/puppet/modules/sudo/files/etc/sudoers scp to --> ____________
 
+6) After including the Sudo to the nodes.pp run the command
+-->sudo puppet agent --server=mgmt-micro-agents.net --no-daemonize --verbose --onetime(This command manually runs puppet one time to include the sudo module).
+
+7)to Run Puppet automatically instead of manually running puppet everytime use command
+
+-->sudo puppet agent --server=mgmt.micro-agents.net _______ASK
+
+
 _-->Repeated the same steps for the other Linux machines (app,storage,management)_
 _
 Management was also configured as an agent. _
