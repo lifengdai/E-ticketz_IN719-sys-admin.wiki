@@ -12,6 +12,9 @@ A puppet module is a collection of related resources that can be applied to a no
 
 4) cd /etc/puppet/manifests/nodes.pp (include sudo within the node resource declaration for the db machine in the the nodes.pp file 
 
+5)Copied the sudoers file from ____ to ______
+cd /etc/puppet/modules/sudo/files/etc/sudoers scp to --> ____________
+
 _-->Repeated the same steps for the other Linux machines (app,storage,management)_
 _
 Management was also configured as an agent. _
@@ -20,4 +23,6 @@ Management was also configured as an agent. _
 Cd /etc/hosts -> Files includes the machine and its details 
 
 hostnames file ? 
+
+
 
