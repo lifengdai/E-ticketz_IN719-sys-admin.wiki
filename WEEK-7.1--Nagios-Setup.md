@@ -28,7 +28,7 @@ Password: P@ssw0rd2
 
 Create 4 files "init.pp, config.pp, service.pp and install.pp"
 
-5)  In the "config.pp" file Edit the file
+5)  **In the _"config.pp_" file, Edit the file**
 * Create a class nagios3::config 
       * This includes the 4 file entries for files that we copied from the training machine to the "files" folder under the nagios3 module.
 
@@ -40,10 +40,27 @@ Create 4 files "init.pp, config.pp, service.pp and install.pp"
 * Created a nagios_service{ MySQL }// tells nagios how we want MySQL servers to be monitored
 * Created a nagios_hostgroup {db-server}// used to identify mysql server to nagios.
 
+**After Adding all the entries on the Config.pp file:**
+* sudo service nagios3 restart
+* sudo puppet agent -server=mgmt.micro-agents.net --no-daemonise --verbose 
+
+**In the init.pp file( /etc/puppet/modules/nagios3/manifests/init.pp)**
+* Add nagios Class (class nagios3 {include nagios3::install, nagios3::config, nagios3::service}
+
+**install.pp( /etc/puppet/modules/nagios3/manifests/install.pp)**
+* Add a new Class (class nagios3::install { include the user and the group) 
+* --see attached code file.
+
+**service.pp (( /etc/puppet/modules/nagios3/manifests/service.pp)**
+* Add a new Class( class nagios3::service, telling the service to be notified when there are any configuration changes).
+* --see attached code file.
+
+
+
+
 **Change the permissions for the files**
 
 sudo chown root:puppet /etc/nagios3/conf.d  
 sudo chmod 775 /etc/nagios3/conf.d 
 
 sudo cmod 644 /etc/nagios3/conf.d/*  (Changes the permissions) 
-
