@@ -47,15 +47,3 @@ sudo chmod 775 /etc/nagios3/conf.d
 
 sudo cmod 644 /etc/nagios3/conf.d/*  (Changes the permissions) 
 
-
-
-
-
-1) Copy the nagios3 files from the training machine to the management machine under.
-
- 
-
-
-
-
-
