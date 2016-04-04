@@ -12,7 +12,7 @@ Password: P@ssw0rd2
 **Configuring Nagios using Puppet**
 **On the TRAINING Machine**
 
-1)Installed nagios3 module manually using (sudo apt-get install nagios3)
+1)Installed nagios3 module manually using (sudo apt-get install nagios3) //Must be done as a super user.
 
 2) This created the configurations files that we need to setup nagios on our Management Server
 
