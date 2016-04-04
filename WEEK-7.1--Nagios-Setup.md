@@ -64,3 +64,5 @@ sudo chown root:puppet /etc/nagios3/conf.d
 sudo chmod 775 /etc/nagios3/conf.d 
 
 sudo cmod 644 /etc/nagios3/conf.d/*  (Changes the permissions) 
+
+__Now after going to the nagios 3 console ( 10.25.1.165/nagios3) and logging in as nagiosadmin the db server will now appear under the "Hosts" tab.__
