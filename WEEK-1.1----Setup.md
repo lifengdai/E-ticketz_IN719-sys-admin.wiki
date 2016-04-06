@@ -1,4 +1,4 @@
-####On every machine
+####On every machine(Except windows)
 ######Added user:
 
       adduser dail3
