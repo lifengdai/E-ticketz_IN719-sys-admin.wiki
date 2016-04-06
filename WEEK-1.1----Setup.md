@@ -14,3 +14,12 @@
       usermod -aG cfranz sudo
 
       usermod -aG madhvilaxman sudo
+
+####On windows machine
+######Added user
+
+      Go to Start->Administrative Tools->Active Directory Users and Computers
+
+      then right click on User->New->user
+
+      then add user dail3, cfranz, madhvilaxman
