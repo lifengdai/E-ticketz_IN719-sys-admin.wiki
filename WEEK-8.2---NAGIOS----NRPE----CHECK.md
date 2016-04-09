@@ -52,6 +52,7 @@ NRPE ON THE WINDOWS MACHINE
 `check_hd, check_service, check_load`  
 * Declared each of the command services and the host_group on the `/etc/puppet/modules/nagios3/manifests/config.pp`
 * Restart the NSCLient Service on the AD machine, 
+* Add the Node to the nodes.pp file on the management machine
 * On the Management Machine `sudo service nagios3 restart`
 * Check the Nagios Page to see the services. 
 
