@@ -17,6 +17,7 @@
 * `change -d 0`
 * And Done
 
+-------------------------------------------------------------------------------------------------------------------------
 **ADD USERS TO A SPECIFIC GROUP**   
 
 1)ADD USER TO A GROUP ON WINDOWS  
@@ -31,9 +32,23 @@
 * click OK for all the remaining pop-up windows until finish.    
 
 
-1)ADD USER TO A GROUP -LINUX (DB,STORAGE,APP,MANAGEMENT)       
+2)ADD USER TO A GROUP -LINUX (DB,STORAGE,APP,MANAGEMENT)       
 `sudo usermod -a -G`   
 
-REMOVE USERS FROM A SPECIFIC GROUP   
-1)REMOVE USERS FROM A GROUP -WINDWOS MACHINE    
 
+-------------------------------------------------------------------------------------------------------------------------
+**REMOVE USERS FROM A SPECIFIC GROUP**    
+
+1)REMOVE USERS FROM A GROUP - WINDOWS MACHINE   
+* Open cmd and Run the `lusrmgr.msc command `   
+* Click on Users and Find the User.
+* On the Selected USER -->Right Click to remove it from the group
+* Click on Properties and -> Member of
+* Select the specific group that you want to REMOVE THE USER from.
+* click ok for all pop-up windows until finish.       
+
+2)REMOVE USERS FROM A GROUP - LINUX   
+`sudo gpasswd -d`   
+
+
+-------------------------------------------------------------------------------------------------------------------------
