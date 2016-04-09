@@ -17,17 +17,13 @@
 * Add the service the Node.pp file under` /etc/puppet/manifests/nodes.pp`
 * Add the service to the config.pp file under `/etc/puppet/modules/nagios3/manifests/config.pp`
 * Add a host_group for the service under the same file
-* Restart the service after making changes to the configuration.
+* Restart the service after making changes to the configuration.   
+     <code>sudo puppet agent --server=mgmt.micro-agents.net --no-daemonize --verbose</code>  
+     <code>sudo service nagios-nrpe-server restart</code>
 
-          <code>sudo puppet agent --server=mgmt.micro-agents.net --no-daemonize --verbose</code>
-
-          <code>sudo service nagios-nrpe-server restart</code>
-
-**Change permissions if required**
-
-       <code> sudo chmod 644 /etc/nagios3/conf.d/* </code>
-
-       <code>sudo chmod 755 /etc/nagios3/conf.d/</code>
+**Change permissions if required**  
+     <code> sudo chmod 644 /etc/nagios3/conf.d/* </code>     
+     <code>sudo chmod 755 /etc/nagios3/conf.d/</code>
 
 
 **Same for all other Debian Machines**
@@ -43,18 +39,27 @@ NRPE ON THE WINDOWS MACHINE
 * Install the NSCP-0.4.2.114-x64.msi ( google and download :+1: )
 * Remotely copy the config file to the Windows Machine under `C:/Programfiles/`
 
-**-> the Mgmt Machine**, 
-
+**-> the Mgmt Machine**  
 <code> sudo puppet agent --server=mgmt.micro-agents.net --no-daemonize --verbose </code>
     
-**Change permissions if required**
+**Change permissions if required**  
+<code> sudo chmod 644 /etc/nagios3/conf.d/* </code>  
+<code> sudo chmod 755 /etc/nagios3/conf.d/ </code>   
 
-<code> sudo chmod 644 /etc/nagios3/conf.d/* </code>
+**CHECK COMMANDS**
+* Create ALIAS for the various Check Commands and declared them on the Ad Machine(remotely connect)
+`C: /ProgramFiles/NSClient/nsclient.ini`  
+`check_hd, check_service, check_load`  
+* Declared each of the command services and the host_group on the `/etc/puppet/modules/nagios3/manifests/config.pp`
+* Restart the NSCLient Service on the AD machine, 
+* On the Management Machine `sudo service nagios3 restart`
+* Check the Nagios Page to see the services. 
 
-<code> sudo chmod 755 /etc/nagios3/conf.d/ </code>
 
 
 
+
+ 
 
 
 
