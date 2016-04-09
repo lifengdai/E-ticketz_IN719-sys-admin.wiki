@@ -5,4 +5,4 @@
 #####Team member
 `Lifeng Dai` :boy:
 
-`Madhvi` :girl:
+`Madhvi Laxman` :girl:
