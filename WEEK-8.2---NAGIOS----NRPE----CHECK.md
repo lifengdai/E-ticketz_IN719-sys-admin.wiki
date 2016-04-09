@@ -1,4 +1,4 @@
-**1. NRPE SERVER CONFIGURATION **
+### NRPE SERVER CONFIGURATION 
 
 **On the Management Machine**
 * Create a NRPE modules under <code> /etc/puppet/modules/nrpe </code>
