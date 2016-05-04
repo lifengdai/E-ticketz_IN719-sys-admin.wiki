@@ -12,6 +12,8 @@
 * Under <code> /etc/nagios/nrpe.cfg </code> Changed the Allowed hosts: added `mgmt.micro-agents.net`
 * Changed the command definition to match the Hard drive ID 
         `command[check_hd]=/usr/lib/nagios/plugins/check_disk -w 20% -c 10% -p /dev/disk/by-uuid/131e1a98-f76a-44d3-88c6-b95e9abef9b4`
+   
+<code>sudo service nagios-nrpe-server restart</code>
 
 **On the Management Machine**
 * Add the service the Node.pp file under` /etc/puppet/manifests/nodes.pp`
@@ -19,7 +21,7 @@
 * Add a host_group for the service under the same file
 * Restart the service after making changes to the configuration.   
      <code>sudo puppet agent --server=mgmt.micro-agents.net --no-daemonize --verbose</code>  
-     <code>sudo service nagios-nrpe-server restart</code>
+    
 
 **Change permissions if required**  
      <code> sudo chmod 644 /etc/nagios3/conf.d/* </code>     
