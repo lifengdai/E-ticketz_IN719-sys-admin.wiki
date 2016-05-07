@@ -24,8 +24,8 @@
     
 
 **Change permissions if required**  
-     <code> sudo chmod 644 /etc/nagios3/conf.d/* </code>     
-     <code>sudo chmod 755 /etc/nagios3/conf.d/</code>
+     <code> sudo chown root:puppet /etc/nagios3/conf.d </code>  
+     <code> sudo chmod 775 /etc/nagios3/conf.d/ </code>  
 
 
 **Same for all other Debian Machines**
