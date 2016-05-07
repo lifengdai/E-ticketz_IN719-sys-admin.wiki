@@ -45,8 +45,8 @@ NRPE ON THE WINDOWS MACHINE
 <code> sudo puppet agent --server=mgmt.micro-agents.net --no-daemonize --verbose </code>
     
 **Change permissions if required**  
-<code> sudo chmod 644 /etc/nagios3/conf.d/* </code>  
-<code> sudo chmod 755 /etc/nagios3/conf.d/ </code>   
+<code> sudo chown root:puppet /etc/nagios3/conf.d </code>  
+<code> sudo chmod 775 /etc/nagios3/conf.d/ </code>   
 
 **CHECK COMMANDS**
 * Create ALIAS for the various Check Commands and declared them on the Ad Machine(remotely connect)
