@@ -49,7 +49,7 @@ e)In the Device{} section change
 * Always Open = yes;        
 
 f) In the Messages{} section change the director name to " `director=mgmt.micro-agents.net-dir` "       
-[Bacula-storage(bacula-sd.conf)](https://github.com/lifengdai/E-ticketz_IN719-sys-admin/blob/master/PuppetModules/newConfig/bacula-storage/files/bacula-sd.conf)
+[Bacula-storage(bacula-sd.conf)](https://github.com/lifengdai/E-ticketz_IN719-sys-admin/blob/master/PuppetModules/newConfig/bacula-storage/files/bacula-sd.conf)       
 
 
 
