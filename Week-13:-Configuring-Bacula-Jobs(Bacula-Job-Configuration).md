@@ -43,14 +43,31 @@ d)Restricted Directors
 * name = mgmt.micro-agents.net-mon           
 * Password = Didn't change password                  
 
-e)In the Device{} section change     
+e)In the `Device{}` section change     
 * Archive Device = /home/bacula/backups     
 * Automatic Mount = no;     
 * Always Open = yes;        
 
-f) In the Messages{} section change the director name to " `director=mgmt.micro-agents.net-dir` "       
+f) In the `Messages{}` section change the director name to " `director=mgmt.micro-agents.net-dir` "       
 [Bacula-storage(bacula-sd.conf)](https://github.com/lifengdai/E-ticketz_IN719-sys-admin/blob/master/PuppetModules/newConfig/bacula-storage/files/bacula-sd.conf)       
 
+
+**TO APPLY THE CONFIGURATION**       
+a) On each machine (`sudo killall puppet`)     
+b)Run `sudo puppet agent --server=mgmt.micro-agents.net --no-daemonize --verbose`      
+c) On mgmg go to bconsole (type the bconsole command)    
+`bconsole `       
+`show filesets` //Shows the files Bacula is configured to Backup         
+`status dir`,status client and status storage,db,mgmt,app //see status of the services          
+`run` //to run and see the available jobs         
+`1` //to Backup the first one on list       
+`yes`      
+`messages` // shows the status messages          
+`label` // Prepare the device and if a menu pops-up select File option          
+`VolumeNAME` //Name your backup here          
+`File` //Choose FIle to put the backup that Volume in a pool            
+`restoreall`  //Menu option 5         
+`done`    
 
 
 
