@@ -31,7 +31,7 @@ e) Comment out the "FDADDRESS" for all the files except the one for mgmt-bacula-
 Refer to the configuration [bacula-file(bacula-fd.conf)](https://github.com/lifengdai/E-ticketz_IN719-sys-admin/blob/master/PuppetModules/newConfig/bacula-file/files/app-bacula-fd.conf)        
 
  
-bacula-storage    
+**bacula-storage**    
 (`/etc/puppet/modules/bacula-storage/files/bacula-ds.conf`)     
 a)Definition Storage{Name = storage.micro-agents.net-sd }  same as the one on bacula-dir.conf Client definition {}    
 b) Comment out the "SDADDRESS"       
@@ -46,7 +46,12 @@ d)Restricted Directors
 e)In the Device{} section change     
 * Archive Device = /home/bacula/backups     
 * Automatic Mount = no;     
-* Always Open = yes;     
+* Always Open = yes;        
+
+f) In the Messages{} section change the director name to " `director=mgmt.micro-agents.net-dir` "       
+[Bacula-storage(bacula-sd.conf)](https://github.com/lifengdai/E-ticketz_IN719-sys-admin/blob/master/PuppetModules/newConfig/bacula-storage/files/bacula-sd.conf)
+
+
 
 
 
