@@ -12,13 +12,47 @@ g)As we also have a `Console` we need to declare the `Bacula Console` on the Dir
 For Configuration  [Bacula-dir.conf](https://github.com/lifengdai/E-ticketz_IN719-sys-admin/blob/master/PuppetModules/newConfig/bacula-directory/files/bacula-dir.conf)       
 
 For `BConsole` on the same file (`/etc/puppet/modules/bacula-directory/files/bacula-dir.conf`)     
-Change the name to " `mgmt.micro-agents.net-mon` "       
+Change the name to " `mgmt.micro-agents.net-mon` " 
 
+**bconsole**  
+(`/etc/puppet/modules/bacula-directory/files/bconsole.conf`)   
+Only changed the name to the full qualified name " `mgmt.micro-agents.net-dir` "      
+[Bacula-director(bconsole.conf)](https://github.com/lifengdai/E-ticketz_IN719-sys-admin/blob/master/PuppetModules/newConfig/bacula-directory/files/bconsole.conf)   
+
+   
 **bacula-file**   
 (`/etc/puppet/modules/bacula-file/files/`)      
 a)Create in total 5 bacula-fd files( `app-bacula-fd.conf, db-bacula-fd.conf, mgmt-bacula-fd.conf, storage-bacula-fd.conf,bacula-fd.conf`)      
-b)For each file `bacula-fd.conf` files as mentioned in (a) change the passwords and names to match the password to the one on `bacula-dir.conf` for mgmt client passwords and the names to the fully qualified names declared on the Clients.
-Refer to the configuration [bacula-file(bacula-fd.conf)](https://github.com/lifengdai/E-ticketz_IN719-sys-admin/blob/master/PuppetModules/newConfig/bacula-file/files/app-bacula-fd.conf)      
+b)For each file `bacula-fd.conf` files as mentioned in (a) change the `passwords and names` to match the password to the one on `bacula-dir.conf` for mgmt client passwords and the names to the fully qualified names declared on the Clients.   
+Director {`Name = mgmt.micro-agents.net-dir`}     
+c)For the Restricted Director section change the name to the fully qualified name for monitoring => `mgmt.micro-agents.net-mon`      
+d)Change the `FileDaemon` to the fully qualified name as the name of the `Clients` on `bacula-dir.conf`    
+e) Comment out the "FDADDRESS" for all the files except the one for mgmt-bacula-fd.conf       
+Refer to the configuration [bacula-file(bacula-fd.conf)](https://github.com/lifengdai/E-ticketz_IN719-sys-admin/blob/master/PuppetModules/newConfig/bacula-file/files/app-bacula-fd.conf)        
+
+ 
+bacula-storage    
+(`/etc/puppet/modules/bacula-storage/files/bacula-ds.conf`)     
+a)Definition Storage{Name = storage.micro-agents.net-sd }  same as the one on bacula-dir.conf Client definition {}    
+b) Comment out the "SDADDRESS"       
+c) List directors      
+* Password for the Director matches the one on in the Storage{}         
+* name = mgmt.micro-agents.net-dir          
+
+d)Restricted Directors         
+* name = mgmt.micro-agents.net-mon           
+* Password = Didn't change password                  
+
+e)In the Device{} section change     
+* Archive Device = /home/bacula/backups     
+* Automatic Mount = no;     
+* Always Open = yes;     
+
+
+
+
+
+
    
 
 
@@ -32,4 +66,3 @@ Refer to the configuration [bacula-file(bacula-fd.conf)](https://github.com/life
 
 
    
-
