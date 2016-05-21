@@ -15,4 +15,10 @@ c)Describe a `FileSet` for the `MySql`
 `user => 'root',`        
 `hour => 1,`      
 `minute => 20,`       
-`}`
+`}`    
+
+**To test** if the Backup has been configured     
+On db -> `sudo killall puppet` (if puppet is still running)         
+Run `sudo puppet agent --server=mgmt.micro-agents.net --no-daemonize --verbose`     
+
+Under the `/home` a `db-backup.sql` back up file will be added.(File that you have defined in the `cron` job on `config.pp`)     
