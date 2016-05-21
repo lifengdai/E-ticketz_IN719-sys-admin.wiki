@@ -6,9 +6,8 @@ c)Add a `job{}` for each machine(`storage, app,ad,db`)
 d)Alter the `FileSet` for Full set backup     
 e)Describe a `Schedule` for the Backup        
 f)Describe all the `clients` required for the Backup (`storage, app,ad,db`)     
-g)As we also have a `Console` we need to declare the `Bacula Console` on the Director (`Console{}`)      
-
-     
+g)As we also have a `Console` we need to declare the `Bacula Console` on the Director (`Console{}`)    
+For Configuration  [Bacula-dir.conf](https://github.com/lifengdai/E-ticketz_IN719-sys-admin/blob/master/PuppetModules/newConfig/bacula-directory/files/bacula-dir.conf)   
 
 
 
