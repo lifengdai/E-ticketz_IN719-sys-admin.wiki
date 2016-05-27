@@ -8,7 +8,8 @@
 [bacula-dir.conf](https://github.com/lifengdai/E-ticketz_IN719-sys-admin/blob/master/PuppetModules/FinalConfig/bacula-directory/files/bacula-dir.conf)      
 Configure The Bacula Director    
 Define a FileSet{}    
-Define a Job{} for the backup      
+Define a Job{} for the backup     
+ 
 `Job {`      
 `Name = "adBackup"`     
 `Type = Backup`       
@@ -31,4 +32,7 @@ Define a Job{} for the backup
    `}`    
      `File = "C:/Users"`     
 `}` 
-`}`
+`}`    
+
+* Testing for ad Same as the others      
+* Run Bconsole
