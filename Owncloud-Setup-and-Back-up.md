@@ -1,4 +1,4 @@
-1. Set up OwnCloud on App machine using this instructions on this file.(Add link here)     
+1. Set up OwnCloud on App machine using this instructions on this file. [Owncloud setup instructions](https://github.com/lifengdai/E-ticketz_IN719-sys-admin/blob/master/PuppetModules/owncloud.pdf)     
 2. Setup a module for own cloud. [Owncloud manifest ](https://github.com/lifengdai/E-ticketz_IN719-sys-admin/tree/master/PuppetModules/FinalConfig2/puppet/modules/owncloud/manifests)    
 3. Copy the files from app machine "config.php and release.key" into the management machine under the owncloud module. [Owncloud Files](https://github.com/lifengdai/E-ticketz_IN719-sys-admin/tree/master/PuppetModules/FinalConfig2/puppet/modules/owncloud/files)     
 4.Include the package "owncloud" on `nodes.pp`             
